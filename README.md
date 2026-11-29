@@ -11,3 +11,6 @@
 รันสคริปต์ตรวจ log ด้วยคำสั่ง
 
     ./scripts/check-errors.sh app.log
+## ก้าวต่อไป
+
+- บทที่ 3: ผลัก repository ขึ้น GitHub แล้วทำงานเป็นทีม
